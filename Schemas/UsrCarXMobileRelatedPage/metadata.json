@@ -1,0 +1,28 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "ac545492-b121-4cb0-81d7-3c4778253861",
+      "A2": "UsrCarXMobileRelatedPage",
+      "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "5530927f-22ea-e7c9-4ccf-506d3a6c2ed2",
+      "B8": "0.0.0.0",
+      "AD1": "88852415-3b10-482c-ac3a-da3f372838da",
+      "AD2": "EntitySchemaManager",
+      "AD3": "MobileRelatedPage",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "Pages": [
+          {
+            "UId": "8154daa6-326c-4b34-9c96-e8a6b43f286e",
+            "PageSchemaUId": "b1e25bf6-e65d-4641-a6f9-d0eccc69ea3f",
+            "IsDefault": true
+          }
+        ]
+      }
+    }
+  }
+}

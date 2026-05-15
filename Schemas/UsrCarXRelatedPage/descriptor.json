@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "ee20a93e-5bd4-4d74-be88-f43a2696634a",
+    "Name": "UsrCarXRelatedPage",
+    "ModifiedOnUtc": "\/Date(1773757520000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "CarX (Page settings)",
+    "DependsOn": []
+  }
+}

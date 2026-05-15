@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "1f6b34cb-1c43-e2a5-1c40-e0addb5da90d",
+    "Name": "DeleteYellowLight",
+    "DBEngineType": 0,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1772742681000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

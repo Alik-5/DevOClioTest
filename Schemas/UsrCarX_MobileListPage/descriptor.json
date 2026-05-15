@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5f4561cd-c553-4015-9de1-ef7984d0e2ea",
+    "Name": "UsrCarX_MobileListPage",
+    "ModifiedOnUtc": "\/Date(1773757520000)\/",
+    "Parent": {
+      "UId": "011e7dda-a763-4535-9b9a-e09eddd047be",
+      "Name": "BaseMobileListTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "CarX mobile list page",
+    "DependsOn": []
+  }
+}

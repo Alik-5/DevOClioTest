@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "34926400-bbec-4410-b3f4-5efb1ca3ac62",
+    "Name": "UsrCarX_FormPage",
+    "ModifiedOnUtc": "\/Date(1773860966000)\/",
+    "Parent": {
+      "UId": "3b2e117f-8c6b-4ca5-80a2-7ebb497cddf9",
+      "Name": "PageWithTabsFreedomTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "CarX form page"
+  }
+}

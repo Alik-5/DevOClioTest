@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "029124fd-3a33-478a-bc8b-054941e5753f",
+    "Name": "UsrCarsCounter",
+    "ModifiedOnUtc": "\/Date(1773906010000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Cars Counter"
+  }
+}

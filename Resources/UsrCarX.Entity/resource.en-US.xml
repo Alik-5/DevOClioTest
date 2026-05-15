@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="CarX" />
+			<Item Name="Columns.UsrCarId.Caption" Value="CarId" />
+			<Item Name="Columns.UsrCarStatus.Caption" Value="Car Status" />
+			<Item Name="Columns.UsrComment.Caption" Value="Comment" />
+			<Item Name="Columns.UsrMilage.Caption" Value="Milage,KM" />
+			<Item Name="Columns.UsrName.Caption" Value="Name" />
+			<Item Name="Columns.UsrPrice.Caption" Value="Price per day,USD" />
+		</Items>
+	</Group>
+</Resources>

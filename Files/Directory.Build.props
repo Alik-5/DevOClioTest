@@ -1,0 +1,9 @@
+<Project>
+	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/UsrCarX/Schemas/UsrCarsCounter/UsrCarsCounter.cs" Condition="Exists('$(PkgPath)/UsrCarX/Schemas/UsrCarsCounter/UsrCarsCounter.cs')" />
+		<Compile Include="$(PkgPath)/UsrCarX/Schemas/UsrCarStatusA/UsrCarStatusA.cs" Condition="Exists('$(PkgPath)/UsrCarX/Schemas/UsrCarStatusA/UsrCarStatusA.cs')" />
+		<Compile Include="$(PkgPath)/UsrCarX/Schemas/UsrCarX/UsrCarX.cs" Condition="Exists('$(PkgPath)/UsrCarX/Schemas/UsrCarX/UsrCarX.cs')" />
+		<Compile Include="$(PkgPath)/UsrCarX/Schemas/UsrTrafficLight/UsrTrafficLight.cs" Condition="Exists('$(PkgPath)/UsrCarX/Schemas/UsrTrafficLight/UsrTrafficLight.cs')" />
+		<Compile Include="$(PkgPath)/UsrCarX/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs" Condition="Exists('$(PkgPath)/UsrCarX/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs')" />
+	</ItemGroup>
+</Project>

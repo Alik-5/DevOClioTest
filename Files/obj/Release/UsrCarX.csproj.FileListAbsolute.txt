@@ -1,0 +1,10 @@
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\Bin\UsrCarX.dll
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\Bin\UsrCarX.pdb
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.csproj.AssemblyReference.cache
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.GeneratedMSBuildEditorConfig.editorconfig
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.AssemblyInfoInputs.cache
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.AssemblyInfo.cs
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.csproj.CoreCompileInputs.cache
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.sourcelink.json
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.dll
+C:\DevO\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrCarX\Files\obj\Release\UsrCarX.pdb

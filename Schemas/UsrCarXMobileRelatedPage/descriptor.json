@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "ac545492-b121-4cb0-81d7-3c4778253861",
+    "Name": "UsrCarXMobileRelatedPage",
+    "ModifiedOnUtc": "\/Date(1773757520000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "CarX (Mobile page settings)",
+    "DependsOn": []
+  }
+}

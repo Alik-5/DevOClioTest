@@ -1,0 +1,10 @@
+= MetaData.Schema.UId "b1e25bf6-e65d-4641-a6f9-d0eccc69ea3f"
+= MetaData.Schema.A2 "UsrCarX_MobileFormPage"
+= MetaData.Schema.A5 "d484d861-d8e5-4a3f-84ad-1d9256189431"
+~ MetaData.Schema.B2 ["e92014a0-8794-479f-89e8-25c1fee45302","6f16c2ce-eac1-43a0-bcdd-8290ca5ddcdc","943083b3-7544-4990-b218-6a70b4e057bb","a3a9d74b-d6e6-4801-ae63-de201a96d253"]
+= MetaData.Schema.B6 "a00051f4-cde3-4f3f-b08e-c5ad1a5c735a"
+= MetaData.Schema.HD1 "019c694a-1a3b-4812-b2e5-219b326061ae"
+= MetaData.Schema.HD6 "null"
+- MetaData.Schema.B7
+- MetaData.Schema.HD12
++ MetaData.Schema.B7 false
